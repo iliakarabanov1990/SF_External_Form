@@ -5,6 +5,24 @@
 <title>Hello World</title>
 </head>
 <body>
-Hello, world 2!
+<script src="https://nosoftware-force-7885-dev-ed.scratch.my.salesforce-sites.com/lightning/lightning.out.js"></script>
+<div id="lightningLocator"></div>
+<script>
+	$Lightning.use (
+		'byner:ApplicationFormApp',
+		() => {
+			$Lightning.createComponent (
+				'byner:applicationForm',
+				{
+					formId : 'a1BPw00000DEoGnMAL',
+					jobId : 'a1PPw00004GXgYHMA1',
+				},
+				'lightningLocator',
+				component => {}
+			);
+		},
+		'https://nosoftware-force-7885-dev-ed.scratch.my.salesforce-sites.com'
+	);
+</script>
 </body>
 </html>
